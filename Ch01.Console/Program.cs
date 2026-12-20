@@ -1,3 +1,4 @@
+using Ch01.Console.Domain;
 using EduHub.Ch01.Domain;
 
 // ═══════════════════════════════════════════════════════════════
@@ -15,3 +16,16 @@ Console.WriteLine("=== EduHub — Club & Event Management ===");
 // TODO 6: In báo cáo tham dự: số đăng ký, số check-in, danh sách tên
 
 Console.WriteLine("\n✅ Demo complete!");
+
+var club = Club.Create("CLB Tin học", "Câu lạc bộ công nghệ");
+
+var ev = Event.Create(
+    club.Id,
+    "Workshop C#",
+    DateTime.Now,
+    50
+);
+
+Console.WriteLine(ev.Title);
+Console.WriteLine(ev.HasCapacity(20));
+Console.WriteLine(ev.HasCapacity(50));

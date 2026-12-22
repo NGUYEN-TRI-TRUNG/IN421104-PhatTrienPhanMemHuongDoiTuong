@@ -14,12 +14,56 @@ Bài tập chương 1 của IN4211, chấm theo HĐ1.3 (bài tập chương). Li
 
 Starter là bộ khung tuỳ chọn: bạn có thể tự tạo solution từ đầu với cấu trúc `Domain/` như đề bài.
 
-## Chạy và build
+## Chạy và build [em không biết thêm ảnh sao nên sao chép lệnh thẩy vào ạ]
 
 ```bash
 dotnet build Ch01.Console.sln
+
+PS C:\Users\LAPTOP\Documents\bài tập\Lập trình hướng đối tượng\IN421104-PhatTrienPhanMemHuongDoiTuong> dotnet build Ch01.Console.sln
+Restore complete (0,6s)
+  Ch01.Console net10.0 succeeded (0,2s) → Ch01.Console\bin\Debug\net10.0\Ch01.Console.dll
+
+Build succeeded in 1,2s
+
 dotnet run --project Ch01.Console
 ```
+PS C:\Users\LAPTOP\Documents\bài tập\Lập trình hướng đối tượng\IN421104-PhatTrienPhanMemHuongDoiTuong> dotnet run --project Ch01.Console
+==============================================
+1. TAO CAU LAC BO
+Ten CLB: Tech Club
+==============================================
+2. THEM THANH VIEN
+Nguyen Van An
+Tran Thi Binh
+Le Van Cuong
+Tong thanh vien: 3
+==============================================
+3. TAO SU KIEN
+Su kien: Workshop AI
+Suc chua: 50
+==============================================
+4. DANG KY SU KIEN
+So luong dang ky: 2
+==============================================
+5. XAC NHAN DANG KY
+Registration 82e3b9e0-6773-40de-ba8d-818c2ff1a6c7: Confirmed
+Registration dea86b9f-2bed-4fa1-83c8-f62c30bded5e: Confirmed
+==============================================
+6. CHECK-IN SU KIEN
+Check-in lúc 22/12/2026 06:38:33 bằng hình thức QrCode.
+==============================================
+7. BAO CAO SU KIEN
+Dang ky: 2/50
+So luot check-in: 1
+Danh sach thanh vien:
+Nguyen Van An: Da check-in
+Tran Thi Binh: Chua check-in
+Le Van Cuong: Chua check-in
+==============================================
+8. KIEM TRA VONG DOI
+Chỉ có thể xác nhận phiếu đăng ký đang Pending.
+==============================================
+DEMO COMPLETE!
 
 Starter build được ngay khi chưa làm (các class còn trống). Khi hoàn thành, chương trình phải in:
 thông tin thành viên, thông tin CLB, thông tin sự kiện (số đăng ký / sức chứa), thông tin check-in và báo cáo tham dự.
